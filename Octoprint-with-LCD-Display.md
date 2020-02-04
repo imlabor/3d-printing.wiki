@@ -24,6 +24,7 @@ We assemble the hardware completely:
 First of all, turn the small spacer screws which are the 4 holes provided for this purpose.
 
 Now place the Raspberry pi at the back of the LCD display and the Raspberry Pi 4 tower ice fan 7 color LED on the Raspberry Pi. 
+
 Use the 4 screws to fix everything together.
 
 Plug the HDMI with micro hdmi connector into the appropriate port and connect the micro USB to USB cable from the LCD display to the Raspberry Pi. 
@@ -46,7 +47,7 @@ Insert the Micro SD card into the SD card reader and connect it to the PC via US
 
 Install the downloaded software balenaEtcher and start it.
 
-* Click on Select Image and select the image downloaded from https://octoprint.org/ (octopi-buster-lite0.17.0)
+* Click on Select Image and select the image downloaded from https://octoprint.org/
 * Click on Select Target and select your USB reader with the Micro SD Card
 * Click on Flash and wait until the Micro SD Card is flashed and validated
 
@@ -105,7 +106,9 @@ Now is a good time to reboot the system with the installed updates.
 
 Enter `sudo reboot now` and the system will reboot.
 
-Let's connect to the system again via Putty and enter the login data again: **login as:** _pi_ **Password:** _raspberry_
+Let's connect to the system again via Putty and enter the login data again: 
+
+**login as:** _pi_ **Password:** _raspberry_
 
  ## Install Treiber for the LCD Display
 
@@ -141,19 +144,13 @@ If you are using a 4.3inch LCD display we have to adjust some settings here to g
 
 Enter `nano /boot/config.txt` and go to the point
 
-_#Enable audio (loads snd_bcm2835)_
-
-_dtparam=audio=on_
-
-_hdmi_force_hotplug=1_
-
-_hdmi_drive=2_
-
-_hdmi_group=2_
-
-_hdmi_mode=87_
-
-_hdmi_cvt 480 320 60 6 0 0 0_
+*    #Enable audio (loads snd_bcm2835):
+*    dtparam=audio=on
+*    hdmi_force_hotplug=1
+*    hdmi_drive=2
+*    hdmi_group=2
+*    hdmi_mode=87
+*    hdmi_cvt 480 320 60 6 0 0 0
 
 
 We change the following value: **delete the 320** and enter the number **800 before the 480**
@@ -235,24 +232,17 @@ enter the following commands:
 add the following under autologinAs: your name
 
     localNetworks:
-
-	“127.0.0.1/8”
-
-	“::1/128”
+    “127.0.0.1/8”
+    “::1/128”
 
 this is what it was supposed to look like:
 
      accessControl:
-
      autologinLocal: true
-
      autologinAs: your name
-
      localNetworks:
-
-	“127.0.0.1/8”
-
-	“::1/128” 
+     “127.0.0.1/8”
+     “::1/128” 
 
 Let's save the whole thing with CTRL+O and finish nano with CTRL+X
 
