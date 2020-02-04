@@ -1,5 +1,3 @@
-My Setup:
-
 # Hardware
 
 * **Ender 3 Pro withSilent Board 1.1.5**
