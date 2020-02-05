@@ -108,7 +108,7 @@ Let's connect to the system again via Putty and enter the login data again:
 
 **login as:** _pi_ **Password:** _raspberry_
 
- ## Install Treiber for the LCD Display
+ ## Install Driver for the LCD Display
 
 For this we use github to download the drivers.
 
