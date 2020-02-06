@@ -1,6 +1,6 @@
 # Hardware
 
-* **Ender 3 Pro withSilent Board 1.1.5**
+* **Ender 3 Pro with Silent Board 1.1.5**
 * **Waveshare LCD4.3inch**
 * **Raspberry Pi 4 (B)**
 * **Raspberry Pi Cam V2**
