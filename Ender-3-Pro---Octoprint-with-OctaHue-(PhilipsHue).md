@@ -1,6 +1,6 @@
 Install OctaHue for OctoPrint Server.
 
-### # Your Print Server can Manage your PhilipsHue Lights.
+### Your Print Server can Manage your PhilipsHue Lights.
 
 ## 3 Status Colours (you can switch the Colours)
 
